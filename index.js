@@ -4,15 +4,15 @@ const port = 3000;
 
 //Ruta 1
 app.get('/', (req, res) => {
-  res.send('Bienvenido al API');
+  res.send('Rebeca Garcia , Argel Gonzalez');
 });
 
 //Ruta 2
-app.get('/saludo', (req, res) => {
-  res.send('Aqui va el mensaje  1, !Hola desde express!');
+app.get('/ulsa', (req, res) => {
+  res.send('Contribuir a la transformación social y al desarrollo educativo a través de la formación integral de líderes, la generación de conocimiento y la proyección social');
 });
 
-//Ruta 3
+//Ruta 4
 app.get('/saludar/:msg', (req, res) => {
   res.send(`hola : ${req.params.msg}`);
 });
